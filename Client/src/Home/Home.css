@@ -1,0 +1,26 @@
+.home-container{
+    margin:8% 5%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.left-section, .right-section{
+    width:50%;
+}
+.left-section{
+    color: white;
+}
+.left-section h1{
+    font-family: cursive;
+    font-size: 40px;
+}
+.left-section h2{
+    font-size: 30px;
+}
+.left-section p{
+    font-size: 22px;
+}
+.right-section{
+    display: flex;
+    justify-content: center;
+}

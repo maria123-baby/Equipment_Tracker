@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "D:/Machine_test/Equipment_Tracker",
+  "configFile": null,
+  "mode": "development",
+  "pid": 18788,
+  "startTime": "win32:639335976835390253",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
