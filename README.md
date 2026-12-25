@@ -39,7 +39,7 @@ A full-stack web application to track underwater equipments, with live updates a
  
 - Open `http://localhost:5173`, register an account and log in.
 
-The frontend runs at `htt API runs at `http://localhost:5000`.
+The API runs at `http://localhost:5000`.
  
  
 
