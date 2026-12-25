@@ -22,7 +22,7 @@ A full-stack web application to track underwater equipments, with live updates a
 # Backend
 - cd Server
 - Run npm init -y
-- Install necessary dependencies using npm install express cors dotenv socket.io 
+- Install necessary dependencies using npm install express cors dotenv socket.io mysql2
 # Create a .env file in Server folder:
 - Include all these things
 ``DB_HOST=localhost``
